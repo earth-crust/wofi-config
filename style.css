@@ -1,0 +1,44 @@
+* {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+}
+
+#window {
+    border-radius: 12px;
+    background-color: rgba(30, 30, 46, 0.85);
+    border: 2px solid #89b4fa;
+}
+
+#outer-box {
+    background-color: transparent;    
+    padding: 10px;
+    spacing: 5px;
+}
+
+#input {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+}
+
+#scroll {
+    border: none;
+}
+
+#entry {
+    padding: 8px 10px;
+    border-radius: 8px;
+    color: #cdd6f4;
+}
+
+#entry:selected {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+#text {
+    margin-left: 5px;
+}
